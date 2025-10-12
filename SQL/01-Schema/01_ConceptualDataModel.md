@@ -76,17 +76,19 @@ This conceptual data model outlines _what_ data the system manages and _how_ cor
 ## **6. Scope**
 
 **In-Scope:**
-✔ Customer Management
-✔ Order Management
-✔ Payment and Shipment Tracking
-✔ Inventory and Supplier Relations (via Product & Category hierarchy)
-✔ Employee and Role Management
+
+- ✔ Customer Management
+- ✔ Order Management
+- ✔ Payment and Shipment Tracking
+- ✔ Inventory and Supplier Relations (via Product & Category hierarchy)
+- ✔ Employee and Role Management
 
 **Out of Scope (for current phase):**
-❌ Marketing Campaigns
-❌ Warehouse Logistics Optimization
-❌ Advanced Inventory Forecasting
-❌ Financial Accounting Integrations
+
+- ❌ Marketing Campaigns
+- ❌ Warehouse Logistics Optimization
+- ❌ Advanced Inventory Forecasting
+- ❌ Financial Accounting Integrations
 
 ---
 
