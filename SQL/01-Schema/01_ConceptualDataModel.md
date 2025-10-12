@@ -1,4 +1,4 @@
-# 🧩 **Conceptual Data Model — RetailAnalyticsDB (Refined Version)**
+# 🧩 **Conceptual Data Model — RetailAnalyticsDB**
 
 ## **1. Business Context**
 
